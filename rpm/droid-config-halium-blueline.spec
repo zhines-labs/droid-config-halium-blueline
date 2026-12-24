@@ -12,6 +12,7 @@
 Provides: ofono-configs-binder
 Provides: ofono-configs
 Requires: droid-config-halium
+Requires: glib-networking
 Requires: acl
 Requires: libgbinder-radio >= 1.4.6
 Requires: libgbinder-tools
