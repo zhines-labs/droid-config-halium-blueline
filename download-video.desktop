@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Download video
+Comment=Save the YouTube link you copied
+Exec=sailfish-qml download-video
+Icon=download-video
+X-Nemo-Application-Type=no-invoker
+
+[X-Sailjail]
+Sandboxing=Disabled

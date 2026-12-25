@@ -1,0 +1,9 @@
+[Unit]
+Description=Download YouTube video %i
+
+[Service]
+Type=simple
+ExecStart=/usr/libexec/download-video/fetch.py %i
+KillMode=mixed
+TimeoutStopSec=15
+Nice=5
