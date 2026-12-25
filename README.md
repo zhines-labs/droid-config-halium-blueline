@@ -63,4 +63,4 @@ Only download videos you have the right to save.
 
 ## License
 
-MIT, as stated in `rpm/download-video.spec`.
+MIT, see [LICENSE](LICENSE).
